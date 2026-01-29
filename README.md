@@ -1,4 +1,4 @@
-Expense Tracker (Java Console Application)
+💰 Expense Tracker (Java Console Application)
 
 A simple Java-based console application to track daily expenses.
 Users can add expenses by category, view all expenses, and calculate the total expense amount.
