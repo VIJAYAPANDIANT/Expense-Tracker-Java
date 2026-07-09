@@ -36,11 +36,11 @@ Expense-Tracker-Java/
 
 1.  **Clone the Repository:**
     ```bash
-    git clone https://github.com/VIJAYAPANDIANT/Expense-Tracker-Java.git
+    git clone https://github.com/VIJAYAPANDIANT/expense-tracker-java.git
     ```
 2.  **Navigate to the Directory:**
     ```bash
-    cd Expense-Tracker-Java
+    cd expense-tracker-java
     ```
 3.  **Compile the Program:**
     ```bash
